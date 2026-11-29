@@ -66,10 +66,11 @@ INSTALLED_APPS = [
 ]
 
 MIDDLEWARE = [
+     "corsheaders.middleware.CorsMiddleware",
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
 
-      "corsheaders.middleware.CorsMiddleware",
+     
 
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -193,5 +194,6 @@ MAILERS = {
 }
 
 CORS_ALLOWED_ORIGINS = [
-    "https://trello-clone-frontend-ivory.vercel.app/"
+    "http://localhost:5173",
+    "https://trello-clone-frontend.vercel.app",
 ]
