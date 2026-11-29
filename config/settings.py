@@ -195,5 +195,5 @@ MAILERS = {
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://trello-clone-frontend.vercel.app",
+    "https://trello-clone-frontend-ivory.vercel.app/",
 ]
